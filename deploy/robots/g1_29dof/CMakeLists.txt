@@ -28,6 +28,8 @@ if(BUILD_BEYONDMIMIC_OFFLINE)
   target_link_libraries(beyondmimic_offline PRIVATE beyondmimic_runtime)
   add_executable(holo_wbt_offline ../../tools/holo_wbt_offline.cpp)
   target_link_libraries(holo_wbt_offline PRIVATE beyondmimic_runtime)
+  add_executable(supermimic_offline ../../tools/supermimic_offline.cpp)
+  target_link_libraries(supermimic_offline PRIVATE beyondmimic_runtime)
 endif()
 
 if(BUILD_ROBOT_CONTROLLER)
