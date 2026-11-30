@@ -182,9 +182,9 @@ FSM:
       Passive: LT + B.on_pressed
     policy_dir: config/policy/beyondmimic/glo_deploy
     start_frame: 0
-    # Staged real-robot escalation 10 -> 30 -> 49 s (full motion, 2450 frames at
+    # Staged real-robot escalation 10 -> 20 -> 30 -> 49 s (full motion, 2450 frames at
     # 50 Hz); raise only after each stage completes with the robot upright.
-    duration_s: 10.0
+    duration_s: 20.0
     max_start_error: 0.25
     max_tilt: 0.85
     max_target_speed: 8.0
