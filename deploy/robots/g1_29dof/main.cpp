@@ -5,6 +5,7 @@
 #include "State_Mimic.h"
 #include "State_BeyondMimic.h"
 #include "State_HoloWbt.h"
+#include "State_SuperMimic.h"
 #include <csignal>
 
 volatile std::sig_atomic_t stop_requested = 0;

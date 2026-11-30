@@ -34,5 +34,6 @@ private:
     float max_anchor_error_=0.35f;
     float prepose_s_=0.0f,prepose_kp_scale_=1.0f;
     bool prepose_only_=false;  // true: ramp to the reference start pose and hold for [RB + X]
+    bool preposing_=false,preposed_=false;  // pre-pose progress flags (set in enter, consumed in run)
 };
 REGISTER_FSM(State_BeyondMimic)
