@@ -80,20 +80,21 @@ FSM:
     transitions:
       Passive: LT + B.on_pressed
       BeyondMimic: LT(2s) + right.on_pressed
-    # Standing PD based on config.yaml, with ankle Kp/Kd set to 150/3 for trial (not validated).
-    # Dance entry restores training PD from deploy.yaml.
+    # Standing PD raised 2026-11-30: real robot slowly tipped forward in FixStand.
+    # hip_pitch 100->150, knee 150->200, ankle_pitch 150->250 (kd 2->4, 4->6, 3->5).
+    # FixStand-only holding gains; dance entry still restores training PD from deploy.yaml.
     kp:
-    - 100.0
-    - 100.0
-    - 100.0
-    - 150.0
-    - 150.0
     - 150.0
     - 100.0
     - 100.0
+    - 200.0
+    - 250.0
+    - 150.0
+    - 150.0
     - 100.0
-    - 150.0
-    - 150.0
+    - 100.0
+    - 200.0
+    - 250.0
     - 150.0
     - 200.0
     - 200.0
@@ -113,17 +114,17 @@ FSM:
     - 40.0
     - 40.0
     kd:
-    - 2.0
-    - 2.0
-    - 2.0
     - 4.0
+    - 2.0
+    - 2.0
+    - 6.0
+    - 5.0
     - 3.0
-    - 3.0
-    - 2.0
-    - 2.0
-    - 2.0
     - 4.0
-    - 3.0
+    - 2.0
+    - 2.0
+    - 6.0
+    - 5.0
     - 3.0
     - 5.0
     - 5.0
